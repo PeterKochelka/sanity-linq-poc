@@ -1,0 +1,25 @@
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\obj\Debug\net9.0\Sanity.Linq experiment.csproj.AssemblyReference.cache
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\obj\Debug\net9.0\Sanity.Linq experiment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\obj\Debug\net9.0\Sanity.Linq experiment.AssemblyInfoInputs.cache
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\obj\Debug\net9.0\Sanity.Linq experiment.AssemblyInfo.cs
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\obj\Debug\net9.0\Sanity.Linq experiment.csproj.CoreCompileInputs.cache
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\bin\Debug\net9.0\Sanity.Linq experiment.exe
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\bin\Debug\net9.0\Sanity.Linq experiment.deps.json
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\bin\Debug\net9.0\Sanity.Linq experiment.runtimeconfig.json
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\bin\Debug\net9.0\Sanity.Linq experiment.dll
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\bin\Debug\net9.0\Sanity.Linq experiment.pdb
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\bin\Debug\net9.0\Microsoft.Extensions.Http.dll
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\bin\Debug\net9.0\Sanity.Linq.dll
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\obj\Debug\net9.0\Sanity.L.6A567865.Up2Date
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\obj\Debug\net9.0\Sanity.Linq experiment.dll
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\obj\Debug\net9.0\refint\Sanity.Linq experiment.dll
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\obj\Debug\net9.0\Sanity.Linq experiment.pdb
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\obj\Debug\net9.0\Sanity.Linq experiment.genruntimeconfig.cache
+C:\Users\PeterKochelka\Desktop\Sanity.Linq experiment\Sanity.Linq experiment\obj\Debug\net9.0\ref\Sanity.Linq experiment.dll
